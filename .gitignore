@@ -1,0 +1,32 @@
+# Backend (Spring Boot)
+employee-attendance-backend/target/
+employee-attendance-backend/.mvn/
+employee-attendance-backend/mvnw
+employee-attendance-backend/mvnw.cmd
+
+# Frontend (React)
+ems-frontend-happyhues-purple/node_modules/
+ems-frontend-happyhues-purple/build/
+ems-frontend-happyhues-purple/.env.local
+ems-frontend-happyhues-purple/.env.development.local
+ems-frontend-happyhues-purple/.env.test.local
+ems-frontend-happyhues-purple/.env.production.local
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Database
+*.db
+*.sqlite
